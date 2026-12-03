@@ -1,4 +1,0 @@
-snapshot_date,plant_id,material_id,on_hand_qty,reserved_qty,on_order_qty,inventory_status,available_qty,quarantine_reason
-2026-09-30,PLT004,MAT_BAD,1540.0,840,2857,Stockout,700.0,Missing material
-2026-10-31,PLT002,MAT_BAD,3631.0,615,4638,Healthy,3016.0,Missing material
-2026-10-31,PLT004,MAT_BAD,6813.0,524,4042,Healthy,6289.0,Missing material

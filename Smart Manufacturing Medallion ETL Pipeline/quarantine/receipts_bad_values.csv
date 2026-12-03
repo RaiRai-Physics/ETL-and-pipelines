@@ -1,7 +1,0 @@
-receipt_id,supplier_id,material_id,plant_id,expected_date,receipt_date,ordered_qty,received_qty,rejected_qty,inspection_status,fill_rate,late_receipt_flag,quarantine_reason
-RCV00000072,SUP00026,MAT000036,PLT005,2026-09-10,2026-09-10,3301,,112,Passed,0.0,False,Bad receipt quantity
-RCV00000282,SUP00007,MAT000136,PLT001,2026-10-04,2026-10-04,2621,,57,Failed,0.0,False,Bad receipt quantity
-RCV00000949,SUP00050,MAT000012,PLT005,2026-11-11,2026-11-10,2736,,100,Passed,0.0,False,Bad receipt quantity
-RCV00001318,SUP00053,MAT000081,PLT004,2026-09-09,2026-09-09,816,,6,Pending,0.0,False,Bad receipt quantity
-RCV00001944,SUP00049,MAT000062,PLT002,2026-10-10,2026-10-13,1178,,2,Passed,0.0,True,Bad receipt quantity
-RCV00002117,SUP00065,MAT000090,PLT004,2026-11-21,2026-11-21,3586,,86,Failed,0.0,False,Bad receipt quantity
