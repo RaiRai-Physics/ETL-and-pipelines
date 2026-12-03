@@ -1,0 +1,3 @@
+maintenance_order_id,machine_id,created_date,scheduled_date,completed_date,maintenance_type,priority,labor_hours,parts_cost,maintenance_status,quarantine_reason
+MO00000015,MC_BAD,2026-09-02,2026-09-02,2026-09-11,Emergency,Critical,19.2,20567.17,In Progress,Missing machine
+MO00000403,MC_BAD,2026-09-18,2026-09-22,2026-09-21,Preventive,Critical,11.93,17964.04,Cancelled,Missing machine

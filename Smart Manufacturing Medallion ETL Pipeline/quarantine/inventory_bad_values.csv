@@ -1,0 +1,5 @@
+snapshot_date,plant_id,material_id,on_hand_qty,reserved_qty,on_order_qty,inventory_status,available_qty,quarantine_reason
+2026-09-30,PLT001,MAT000047,,287,1268,Overstock,,Bad inventory
+2026-09-30,PLT001,MAT000121,,1192,1454,Stockout,,Bad inventory
+2026-11-30,PLT001,MAT000127,,726,4848,Healthy,,Bad inventory
+2026-11-30,PLT005,MAT000106,,968,4251,Stockout,,Bad inventory

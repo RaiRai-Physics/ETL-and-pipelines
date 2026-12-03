@@ -1,0 +1,8 @@
+receipt_id,supplier_id,material_id,plant_id,expected_date,receipt_date,ordered_qty,received_qty,rejected_qty,inspection_status,fill_rate,late_receipt_flag,quarantine_reason
+RCV00000122,SUP_UNKNOWN,MAT000017,PLT002,2026-09-29,2026-10-06,3877,4070.0,78,Passed,1.0497807583182874,True,Missing supplier
+RCV00000340,SUP_UNKNOWN,MAT000101,PLT004,2026-09-06,2026-09-06,989,989.0,34,Failed,1.0,False,Missing supplier
+RCV00000973,SUP_UNKNOWN,MAT000174,PLT003,2026-09-16,2026-09-15,4999,4999.0,239,Passed,1.0,False,Missing supplier
+RCV00001706,SUP_UNKNOWN,MAT000048,PLT003,2026-11-08,2026-11-11,521,521.0,3,Passed,1.0,True,Missing supplier
+RCV00001926,SUP_UNKNOWN,MAT000137,PLT004,2026-10-29,2026-10-28,4432,4432.0,135,Pending,1.0,False,Missing supplier
+RCV00002233,SUP_UNKNOWN,MAT000106,PLT005,2026-09-14,2026-09-21,3643,3643.0,132,Passed,1.0,True,Missing supplier
+RCV00002248,SUP_UNKNOWN,MAT000143,PLT005,2026-10-01,2026-10-02,2826,2826.0,10,Failed,1.0,True,Missing supplier
