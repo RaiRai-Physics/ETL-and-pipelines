@@ -1,0 +1,24 @@
+work_order_id,product_id,plant_id,line_id,planned_start_date,planned_end_date,planned_qty,priority,work_order_status,source_system,quarantine_reason
+WO00000042,PRD_BAD,PLT001,LINE0002,2026-09-11,2026-09-14,1000,Normal,Cancelled,erp,Missing product
+WO00000260,PRD_BAD,PLT001,LINE0004,2026-11-12,2026-11-14,750,High,Cancelled,erp,Missing product
+WO00000654,PRD_BAD,PLT001,LINE0001,2026-09-21,2026-09-24,500,Normal,In Progress,erp,Missing product
+WO00000836,PRD_BAD,PLT005,LINE0017,2026-09-30,2026-10-04,250,Normal,Cancelled,erp,Missing product
+WO00000992,PRD_BAD,PLT003,LINE0009,2026-11-10,2026-11-12,100,Low,Completed,erp,Missing product
+WO00001087,PRD_BAD,PLT004,LINE0014,2026-11-03,2026-11-06,1000,Normal,Released,erp,Missing product
+WO00001223,PRD_BAD,PLT002,LINE0007,2026-10-04,2026-10-07,750,Low,Completed,erp,Missing product
+WO00001363,PRD_BAD,PLT003,LINE0011,2026-09-06,2026-09-10,1500,Normal,In Progress,erp,Missing product
+WO00001480,PRD_BAD,PLT001,LINE0003,2026-09-28,2026-09-29,1500,Critical,In Progress,erp,Missing product
+WO00001527,PRD_BAD,PLT002,LINE0005,2026-10-02,2026-10-05,250,Low,In Progress,erp,Missing product
+WO00001858,PRD_BAD,PLT001,LINE0001,2026-10-26,2026-10-29,750,High,Released,erp,Missing product
+WO00001935,PRD_BAD,PLT003,LINE0010,2026-10-10,2026-10-14,1500,Normal,In Progress,erp,Missing product
+WO00001995,PRD_BAD,PLT005,LINE0019,2026-10-26,2026-10-29,750,High,Cancelled,erp,Missing product
+WO00002198,PRD_BAD,PLT001,LINE0004,2026-10-20,2026-10-22,250,High,Cancelled,erp,Missing product
+WO00002745,PRD_BAD,PLT002,LINE0007,2026-11-23,2026-11-27,1000,High,In Progress,erp,Missing product
+WO00002906,PRD_BAD,PLT003,LINE0010,2026-10-04,2026-10-07,250,Normal,Released,erp,Missing product
+WO00002920,PRD_BAD,PLT004,LINE0013,2026-11-24,2026-11-26,1500,Normal,Completed,erp,Missing product
+WO00003277,PRD_BAD,PLT003,LINE0012,2026-11-04,2026-11-06,750,Normal,In Progress,erp,Missing product
+WO00003519,PRD_BAD,PLT003,LINE0012,2026-11-22,2026-11-25,1000,Low,Cancelled,erp,Missing product
+WO00003759,PRD_BAD,PLT004,LINE0013,2026-09-25,2026-09-27,250,Normal,In Progress,erp,Missing product
+WO00003946,PRD_BAD,PLT002,LINE0007,2026-09-27,2026-09-29,500,Critical,Released,erp,Missing product
+WO00004190,PRD_BAD,PLT004,LINE0013,2026-10-22,2026-10-26,1000,Low,Cancelled,erp,Missing product
+WO00004233,PRD_BAD,PLT001,LINE0004,2026-09-23,2026-09-25,1500,Normal,Cancelled,erp,Missing product
