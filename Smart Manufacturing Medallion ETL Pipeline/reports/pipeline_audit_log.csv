@@ -1,0 +1,2 @@
+pipeline_name,run_timestamp_utc,raw_file_count,raw_total_rows,silver_total_rows,quarantine_total_rows,gold_table_count,status
+smart_manufacturing_medallion_etl_project,2026-11-12T05:35:24.341953+00:00,19,87812,87812,213,33,SUCCESS

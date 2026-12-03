@@ -1,0 +1,156 @@
+table_name,column_name,blank_count,distinct_count,sample_values
+machine_cdc,cdc_id,0,25,MCDC000001 | MCDC000002 | MCDC000003 | MCDC000004 | MCDC000005
+machine_cdc,machine_id,0,25,MC00022 | MC00019 | MC00053 | MC00051 | MC00040
+machine_cdc,effective_ts,0,25,2026-09-25 22:12:10 | 2026-11-21 07:39:15 | 2026-10-28 21:48:45 | 2026-11-29 00:03:44 | 2026-10-28 12:50:01
+machine_cdc,operation,0,1,UPDATE
+machine_cdc,new_machine_status,0,4,Maintenance | Standby | Retired | Active
+machine_cdc,new_criticality,0,4,High | Critical | Low | Medium
+machine_cdc,change_reason,0,4,maintenance_status | retirement | condition_review | capacity_change
+product_cdc,cdc_id,0,35,PCDC000001 | PCDC000002 | PCDC000003 | PCDC000004 | PCDC000005
+product_cdc,product_id,0,35,PRD00119 | PRD00067 | PRD00062 | PRD00049 | PRD00093
+product_cdc,effective_ts,0,35,2026-09-09 16:44:54 | 2026-11-03 12:54:27 | 2026-10-30 06:37:29 | 2026-09-18 14:06:31 | 2026-11-07 03:13:36
+product_cdc,operation,0,1,UPDATE
+product_cdc,new_standard_cost,0,35,404.58 | 39.97 | 296.32 | 388.00 | 169.55
+product_cdc,new_active_flag,0,2,Y | N
+product_cdc,change_reason,0,4,engineering_change | supplier_change | cost_rollup | phase_out
+work_orders,work_order_id,0,4500,WO00000001 | WO00000002 | WO00000003 | WO00000004 | WO00000005
+work_orders,product_id,0,121,PRD00073 | PRD00068 | PRD00001 | PRD00072 | PRD00092
+work_orders,plant_id,0,5,PLT003 | PLT004 | PLT002 | PLT001 | PLT005
+work_orders,line_id,0,21,LINE0009 | LINE0014 | LINE0007 | LINE0003 | LINE0004
+work_orders,planned_start_date,0,91,2026-10-17 | 2026-11-05 | 2026-11-27 | 2026-11-29 | 2026-10-07
+work_orders,planned_end_date,0,94,2026-10-20 | 2026-11-07 | 2026-11-28 | 2026-12-01 | 2026-10-19
+work_orders,planned_qty,0,6,750 | 1000 | 500 | 100 | 250
+work_orders,priority,0,5,Low | Normal | High | normal | Critical
+work_orders,work_order_status,0,5,In Progress | released | Cancelled | Completed | Released
+work_orders,source_system,0,1,erp
+energy_usage,usage_date,0,45,2026-10-01 | 2026-10-02 | 2026-10-03 | 2026-10-04 | 2026-10-05
+energy_usage,plant_id,0,5,PLT001 | PLT002 | PLT003 | PLT004 | PLT005
+energy_usage,electricity_kwh,0,225,99675.98 | 96585.27 | 108078.38 | 52159.92 | 47049.88
+energy_usage,natural_gas_mmbtu,0,225,756.31 | 731.06 | 362.07 | 254.56 | 202.39
+energy_usage,renewable_kwh,0,225,23934.83 | 8352.61 | 10716.66 | 13624.26 | 21295.34
+energy_usage,energy_cost,0,225,12596.36 | 14800.03 | 6426.71 | 10853.94 | 10804.52
+inventory_snapshots,snapshot_date,0,3,2026-09-30 | 2026-10-31 | 2026-11-30
+inventory_snapshots,plant_id,0,5,PLT001 | PLT002 | PLT003 | PLT004 | PLT005
+inventory_snapshots,material_id,0,181,MAT000087 | MAT000170 | MAT000030 | MAT000178 | MAT000017
+inventory_snapshots,on_hand_qty,0,1481,3440 | 5979 | 4097 | 84 | 2368
+inventory_snapshots,reserved_qty,0,898,952 | 1124 | 166 | 18 | 1021
+inventory_snapshots,on_order_qty,0,1394,4257 | 1805 | 2739 | 4313 | 1980
+inventory_snapshots,inventory_status,0,5,healthy | Overstock | Low | Healthy | Stockout
+supplier_receipts,receipt_id,0,2400,RCV00000001 | RCV00000002 | RCV00000003 | RCV00000004 | RCV00000005
+supplier_receipts,supplier_id,0,66,SUP00005 | SUP00054 | SUP00028 | SUP00052 | SUP00016
+supplier_receipts,material_id,0,181,MAT000049 | MAT000033 | MAT000071 | MAT000087 | MAT000040
+supplier_receipts,plant_id,0,5,PLT005 | PLT001 | PLT002 | PLT004 | PLT003
+supplier_receipts,expected_date,0,86,2026-11-14 | 2026-09-20 | 2026-11-08 | 2026-10-13 | 2026-10-11
+supplier_receipts,receipt_date,0,95,2026-11-13 | 2026-09-19 | 2026-11-15 | 2026-10-20 | 2026-10-11
+supplier_receipts,ordered_qty,0,1911,2796 | 4979 | 4906 | 4273 | 2280
+supplier_receipts,received_qty,0,1857,1398 | 5227 | 4906 | 3204 | 2280
+supplier_receipts,rejected_qty,0,219,15 | 240 | 117 | 96 | 70
+supplier_receipts,inspection_status,0,4,Passed | passed | Failed | Pending
+machine_telemetry,telemetry_id,0,64800,TEL0000000001 | TEL0000000002 | TEL0000000003 | TEL0000000004 | TEL0000000005
+machine_telemetry,machine_id,0,61,MC00001 | MC00002 | MC_UNKNOWN | MC00003 | MC00004
+machine_telemetry,reading_ts,0,1081,2026-10-01 00:00:00 | 2026-10-01 01:00:00 | 2026-10-01 02:00:00 | 2026-10-01 03:00:00 | 2026-10-01 04:00:00
+machine_telemetry,temperature_c,0,26325,41.886 | 39.025 | 36.465 | 40.167 | 40.848
+machine_telemetry,vibration_mm_s,0,3636,1.429 | 0.572 | 0.184 | 1.083 | 1.842
+machine_telemetry,power_kw,0,50407,69.894 | 90.194 | 80.080 | 65.101 | 70.807
+machine_telemetry,rpm,0,41651,1976.83 | 1819.29 | 1636.94 | 1506.01 | 1978.99
+machine_telemetry,pressure_bar,0,5970,7.713 | 5.776 | 3.753 | 5.463 | 6.634
+machine_telemetry,status_code,0,4,WARNING | NORMAL | normal | TRIP
+machine_telemetry,source_system,0,1,scada
+maintenance_orders,maintenance_order_id,0,1600,MO00000001 | MO00000002 | MO00000003 | MO00000004 | MO00000005
+maintenance_orders,machine_id,0,61,MC00032 | MC00030 | MC00019 | MC00051 | MC00020
+maintenance_orders,created_date,0,91,2026-10-14 | 2026-09-12 | 2026-11-09 | 2026-09-30 | 2026-09-25
+maintenance_orders,scheduled_date,0,96,2026-10-16 | 2026-09-13 | 2026-11-11 | 2026-10-05 | 2026-09-27
+maintenance_orders,completed_date,184,101, | 2026-09-18 | 2026-11-16 | 2026-10-05 | 2026-09-28
+maintenance_orders,maintenance_type,0,5,Inspection | preventive | Emergency | Preventive | Corrective
+maintenance_orders,priority,0,4,Low | High | Medium | Critical
+maintenance_orders,labor_hours,0,1377,27.72 | 18.62 | 36.49 | 1.71 | 42.16
+maintenance_orders,parts_cost,0,1600,27928.63 | 1591.92 | 25301.17 | 2626.83 | 10883.47
+maintenance_orders,maintenance_status,0,5,Open | Completed | open | Cancelled | In Progress
+lines,line_id,0,20,LINE0001 | LINE0002 | LINE0003 | LINE0004 | LINE0005
+lines,plant_id,0,5,PLT001 | PLT002 | PLT003 | PLT004 | PLT005
+lines,line_name,0,20,Asheville Assembly Line 1 | Asheville Assembly Line 2 | Asheville Assembly Line 3 | Asheville Assembly Line 4 | Greenville Components Line 1
+lines,line_type,0,4,Assembly | Packaging | Fabrication | Machining
+lines,rated_units_per_hour,0,5,200 | 120 | 100 | 80 | 150
+lines,commission_date,0,20,2016-10-30 | 2022-02-18 | 04/05/2019 | 04/01/2019 | 2014-07-21
+lines,active_flag,0,2,Y | N
+machines,machine_id,0,60,MC00001 | MC00002 | MC00003 | MC00004 | MC00005
+machines,line_id,0,20,LINE0001 | LINE0002 | LINE0003 | LINE0004 | LINE0005
+machines,machine_name,0,60,Welder-1 | Conveyor-2 | Robot-3 | Welder-4 | Welder-5
+machines,machine_type,0,10,Welder | Conveyor | Robot | Packager | Filler
+machines,manufacturer,0,5,Rockwell | Fanuc | ABB | KUKA | Siemens
+machines,model_number,0,59,MOD-914 | MOD-535 | MOD-371 | MOD-211 | MOD-781
+machines,install_date,0,60,2025-06-24 | 09/05/2019 | 2015-09-11 | 02/20/2021 | 2013-05-05
+machines,rated_power_kw,1,60,92.99 | 62.00 | 153.37 | 44.40 | 32.41
+machines,machine_status,0,5,Maintenance | Standby | Retired | Active | active
+machines,criticality,0,5,Medium | medium | High | Critical | Low
+materials,material_id,0,180,MAT000001 | MAT000002 | MAT000003 | MAT000004 | MAT000005
+materials,material_name,0,180,Raw Material 1 | Raw Material 2 | Raw Material 3 | Raw Material 4 | Raw Material 5
+materials,material_category,0,6,Aluminum | Fasteners | Steel | Electronics | Chemical
+materials,supplier_id,0,60,SUP00064 | SUP00041 | SUP00046 | SUP00004 | SUP00017
+materials,unit_of_measure,0,4,ea | lb | L | kg
+materials,standard_cost,2,179,168.025 | 165.945 | 39.924 | 79.598 | 49.186
+materials,safety_stock_qty,0,5,250 | 2500 | 100 | 500 | 1000
+plants,plant_id,0,5,PLT001 | PLT002 | PLT003 | PLT004 | PLT005
+plants,plant_name,0,5,Asheville Assembly | Greenville Components | Columbus Manufacturing | Fort Worth Industrial | Phoenix Precision
+plants,state,0,5,NC | SC | OH | TX | AZ
+plants,region,0,4,Southeast | Midwest | South | West
+plants,open_date,0,5,2009-09-23 | 2010-08-09 | 2014-10-07 | 2015-08-22 | 2016-01-28
+plants,rated_daily_capacity_units,0,4,6000 | 4000 | 8000 | 10000
+plants,active_flag,0,2,1 | Y
+products,product_id,0,120,PRD00001 | PRD00002 | PRD00003 | PRD00004 | PRD00005
+products,product_name,0,120,Nova Component 1 | Core Component 2 | Nova Component 3 | Prime Component 4 | Nova Component 5
+products,product_family,0,5,Drive Train | Electronics | Housing | Control Module | Packaging
+products,standard_cycle_time_sec,0,120,63.96 | 50.13 | 33.50 | 99.79 | 156.47
+products,standard_cost,0,119,337.05 | 74.00 | 561.74 | 139.69 | 27.73
+products,list_price,0,120,870.80 | 337.38 | 684.08 | 198.26 | 922.92
+products,active_flag,0,2,Y | N
+suppliers,supplier_id,0,70,SUP00001 | SUP00002 | SUP00003 | SUP00004 | SUP00005
+suppliers,supplier_name,0,70,Summit Industrial 1 | Vertex Industrial 2 | Northstar Industrial 3 | Atlas Industrial 4 | Global Industrial 5
+suppliers,country,0,6,USA | DEU | IND | MEX | CHN
+suppliers,supplier_tier,0,5,preferred | Standard | Strategic | Preferred | Backup
+suppliers,lead_time_days,4,9,3 | 14 | 30 | 5 | bad
+suppliers,on_time_rate,0,67,0.9110 | 0.9039 | 0.8017 | 0.7253 | 0.9081
+suppliers,quality_ppm,2,69,1956 | 1196 | 773 | 2953 | 363
+suppliers,active_flag,0,4,Y | Yes | 1 | N
+downtime_events,downtime_event_id,0,2200,DT00000001 | DT00000002 | DT00000003 | DT00000004 | DT00000005
+downtime_events,machine_id,0,61,MC00015 | MC00004 | MC00053 | MC00009 | MC00051
+downtime_events,line_id,0,20,LINE0005 | LINE0002 | LINE0018 | LINE0003 | LINE0017
+downtime_events,event_start_ts,0,2199,2026-10-06 08:20:34 | 2026-09-04 15:15:19 | 2026-10-22 17:46:25 | 2026-11-23 16:20:47 | 2026-11-10 17:27:53
+downtime_events,event_end_ts,33,2168,2026-10-06 16:20:34 | 2026-09-04 17:15:19 | 2026-10-22 18:46:25 | 2026-11-23 16:35:47 | 2026-11-10 18:27:53
+downtime_events,downtime_reason,0,7,Electrical | Planned Maintenance | Material Shortage | Changeover | Quality Hold
+downtime_events,planned_flag,0,2,Y | N
+downtime_events,reported_minutes,0,11,480 | 120 | 60 | 15 | 5
+production_runs,production_run_id,0,3800,RUN000000001 | RUN000000002 | RUN000000003 | RUN000000004 | RUN000000005
+production_runs,work_order_id,0,3790,WO00000876 | WO00004065 | WO00002375 | WO00004007 | WO00001332
+production_runs,line_id,0,21,LINE0015 | LINE0001 | LINE0008 | LINE0006 | LINE0019
+production_runs,product_id,0,121,PRD00041 | PRD00023 | PRD00031 | PRD00053 | PRD00047
+production_runs,run_start_ts,0,3800,2026-09-23 05:35:50 | 2026-11-09 08:06:14 | 2026-10-18 02:32:31 | 2026-11-24 12:27:16 | 2026-10-28 01:07:18
+production_runs,run_end_ts,39,3760,2026-09-23 15:17:32 | 2026-11-09 16:24:27 | 2026-10-18 09:21:08 | 2026-11-24 19:09:42 | 2026-10-28 05:50:23
+production_runs,good_units,0,1111,778 | 1069 | 996 | 1098 | 395
+production_runs,scrap_units,0,96,40 | 57 | 26 | 76 | 0
+production_runs,rework_units,0,60,27 | 42 | 37 | 52 | 5
+production_runs,operator_shift,0,3,A | C | B
+production_runs,run_status,0,4,Running | completed | Completed | Stopped
+defect_events,defect_id,0,2200,DEF000000001 | DEF000000002 | DEF000000003 | DEF000000004 | DEF000000005
+defect_events,inspection_id,0,2200,QI000003540 | QI000003451 | QI000002539 | QI000000368 | QI000000552
+defect_events,defect_code,0,7,ASSEMBLY | SURFACE | LABEL | DIM | CONTAMINATION
+defect_events,severity,0,4,major | Minor | Major | Critical
+defect_events,defect_qty,0,5,5 | 2 | 1 | 3 | 4
+defect_events,disposition,0,4,Rework | Scrap | Use As Is | Return to Supplier
+quality_inspections,inspection_id,0,3800,QI000000001 | QI000000002 | QI000000003 | QI000000004 | QI000000005
+quality_inspections,production_run_id,0,3791,RUN000000001 | RUN000000002 | RUN000000003 | RUN000000004 | RUN000000005
+quality_inspections,product_id,0,121,PRD00041 | PRD00023 | PRD00031 | PRD00053 | PRD00047
+quality_inspections,inspection_ts,0,3799,2026-10-25 23:33:31 | 2026-11-22 01:03:54 | 2026-10-14 16:49:56 | 2026-09-27 23:57:36 | 2026-11-30 09:23:37
+quality_inspections,inspection_type,0,4,Incoming | Audit | Final | In Process
+quality_inspections,units_inspected,0,101,84 | 107 | 109 | 49 | 39
+quality_inspections,defect_units,0,14,8 | 2 | 10 | 11 | 5
+quality_inspections,result,0,4,pass | Pass | Fail | Conditional
+quality_inspections,inspector_id,0,120,INS0044 | INS0064 | INS0073 | INS0106 | INS0001
+calendar,date_key,0,122,20260901 | 20260902 | 20260903 | 20260904 | 20260905
+calendar,calendar_date,0,122,2026-09-01 | 2026-09-02 | 2026-09-03 | 2026-09-04 | 2026-09-05
+calendar,year,0,1,2026
+calendar,quarter,0,2,3 | 4
+calendar,month,0,4,9 | 10 | 11 | 12
+calendar,week_of_year,0,18,36 | 37 | 38 | 39 | 40
+calendar,day_of_week,0,7,2 | 3 | 4 | 5 | 6
+calendar,is_weekend,0,2,N | Y
