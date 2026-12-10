@@ -1,0 +1,18 @@
+{
+  "project_name": "smart_manufacturing_medallion_etl_project",
+  "environment": "local",
+  "bronze_path": "data/bronze/python",
+  "silver_path": "data/silver/python",
+  "quarantine_path": "data/quarantine/python",
+  "gold_path": "data/gold/python",
+  "report_path": "reports/python",
+  "metadata_path": "metadata",
+  "temperature_alert_c": 75.0,
+  "vibration_alert_mm_s": 5.0,
+  "oee_target": 0.85,
+  "high_scrap_rate": 0.05,
+  "supplier_fill_rate_alert": 0.9,
+  "stockout_threshold": 0,
+  "energy_intensity_alert_kwh_per_unit": 20.0,
+  "default_watermark": "1900-01-01 00:00:00"
+}
