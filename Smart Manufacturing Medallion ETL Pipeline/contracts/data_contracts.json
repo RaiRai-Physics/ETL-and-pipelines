@@ -1,0 +1,48 @@
+{
+  "work_orders": {
+    "primary_key": [
+      "work_order_id"
+    ],
+    "foreign_keys": {
+      "product_id": "products.product_id",
+      "line_id": "lines.line_id",
+      "plant_id": "plants.plant_id"
+    }
+  },
+  "production_runs": {
+    "primary_key": [
+      "production_run_id"
+    ],
+    "foreign_keys": {
+      "work_order_id": "work_orders.work_order_id",
+      "product_id": "products.product_id",
+      "line_id": "lines.line_id"
+    }
+  },
+  "machine_telemetry": {
+    "primary_key": [
+      "telemetry_id"
+    ],
+    "foreign_keys": {
+      "machine_id": "machines.machine_id"
+    }
+  },
+  "quality_inspections": {
+    "primary_key": [
+      "inspection_id"
+    ],
+    "foreign_keys": {
+      "production_run_id": "production_runs.production_run_id"
+    }
+  },
+  "supplier_receipts": {
+    "primary_key": [
+      "receipt_id"
+    ],
+    "foreign_keys": {
+      "supplier_id": "suppliers.supplier_id",
+      "material_id": "materials.material_id",
+      "plant_id": "plants.plant_id"
+    }
+  }
+}
